@@ -1,3 +1,7 @@
+Get's the computerinfo of any given hostname or users computers. Output is in the following format:
+
+![image](https://user-images.githubusercontent.com/39239702/214587508-da4ddbbf-1e59-4f42-ac8d-f361e6c23d65.png)
+
 # Input options
 ## Hostname
 Get computer by hostname
